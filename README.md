@@ -1,6 +1,6 @@
 # Fulcrum Speech-to-Text
 
-Ein Diktier-Assistent, der die Groq API für schnelle und präzise Transkriptionen nutzt.
+Ein Diktier-Assistent, der die [Groq Speech-to-Text API](https://console.groq.com/docs/speech-to-text) für schnelle und präzise Transkriptionen nutzt.
 
 ## Features
 
@@ -24,7 +24,6 @@ Ein Diktier-Assistent, der die Groq API für schnelle und präzise Transkription
     .\.venv\Scripts\Activate.ps1 
     pip install -r requirements.txt
     ```
-    *(Hinweis: Eine `requirements.txt` muss noch erstellt werden.)*
 
 3.  **API-Schlüssel konfigurieren (WICHTIG):**
     Dieses Programm benötigt einen API-Schlüssel des Anbieters Groq.
@@ -45,5 +44,11 @@ Ein Diktier-Assistent, der die Groq API für schnelle und präzise Transkription
 -   **Hotkey:** Drücken Sie `Strg + Leertaste`, um die Aufnahme zu starten oder zu stoppen.
 -   **Modus wechseln:** Klicken Sie mit der rechten Maustaste auf das Icon in der Taskleiste, um zwischen dem Live- und dem manuellen Modus zu wechseln. Dies ist nur möglich, wenn keine Aufnahme läuft.
 -   **Beenden:** Klicken Sie mit der rechten Maustaste auf das Tray-Icon und wählen Sie "Beenden".
+
+## Technologie
+
+Die Spracherkennung basiert auf der [Groq Speech-to-Text API](https://console.groq.com/docs/speech-to-text), die das Whisper-Modell von OpenAI hostet und extrem niedrige Latenzzeiten bietet.
+
+---
 
 Dictation Tool leveraging AI by Fulcrum.
