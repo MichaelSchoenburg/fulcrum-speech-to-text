@@ -1,0 +1,9 @@
+# Umgebungsvariablen - NIEMALS HOCHLADEN!
+.env
+
+# Python virtuelle Umgebung
+.venv/
+__pycache__/
+
+# Generierte Audiodateien
+*.wav

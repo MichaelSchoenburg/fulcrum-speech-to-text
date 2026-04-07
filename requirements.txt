@@ -1,0 +1,11 @@
+python-dotenv
+groq
+numpy
+pystray
+sounddevice
+webrtcvad-wheels
+Pillow
+keyboard
+pynput
+pyperclip
+pydub
